@@ -32,3 +32,12 @@ button {
     color: white;
     position: absolute;
 }
+
+.full-page-img {
+    width: 90%;        /* fits nicely on screen */
+    max-width: 600px;  /* limits on big screens */
+    height: auto;      /* keeps aspect ratio */
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
